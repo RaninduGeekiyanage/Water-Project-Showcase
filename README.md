@@ -37,7 +37,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Performance indicators | Track KPIs at a glance |
 
 *Screenshot: Dashboard with main metrics and navigation*
-![Dashboard Overview](assets/dashboard.png)
+![Dashboard Overview](assets/assets/dashboard.PNG)
 
 ---
 

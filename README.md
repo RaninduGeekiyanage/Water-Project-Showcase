@@ -286,17 +286,6 @@ This public repository contains **documentation and showcase assets only**.
 
 ---
 
-## 👉 Next Steps / Getting Involved
-
-Interested in learning more?
-
-1. **Review the Architecture** - Understand the system design above
-2. **Explore Tech Decisions** - Check out why each technology was chosen
-3. **View Demo** - Watch the video demo for workflow examples
-4. **Contact** - Reach out for collaborations or opportunities
-
----
-
 ## 👉 License
 
 This showcase repository is for demonstration purposes. For licensing details, please contact the repository owner.

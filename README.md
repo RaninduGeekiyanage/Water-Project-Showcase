@@ -4,7 +4,7 @@ A production-oriented water utility operations platform for meter reading, billi
 
 ## Description
 
-Water Project is a utility management solution designed to support end-to-end field and office operations. It helps teams capture meter readings, validate billing cycles, manage payments, and generate actionable insights for water utility management. The platform serves three key user roles with specialized workflows optimized for their daily operations.
+Water Project is a utility management solution designed to support end-to-end field and office operations. It helps teams capture meter readings, validate billing cycles, manage payments, and generate comprehensive reports for informed decision-making.
 
 ---
 
@@ -37,7 +37,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Performance indicators | Track KPIs at a glance |
 
 *Screenshot: Dashboard with main metrics and navigation*
-![Dashboard Overview](assets/assets/dashboard.PNG)
+![Dashboard Overview](assets/dashboard.PNG)
 
 ---
 
@@ -273,7 +273,7 @@ Instead of static screenshots, consider a video demo for better UX:
     <td align="center"><strong>Member Ledger</strong></td>
   </tr>
   <tr>
-    <td><a href="assets/dashboard.png"><img src="assets/dashboard_thumb.png" width="250" alt="Dashboard"/></a></td>
+    <td><a href="assets/dashboard.PNG"><img src="assets/dashboard_thumb.png" width="250" alt="Dashboard"/></a></td>
     <td><a href="assets/mobile_reading.png"><img src="assets/mobile_reading_thumb.png" width="250" alt="Mobile Reading"/></a></td>
     <td><a href="assets/ledger.png"><img src="assets/ledger_thumb.png" width="250" alt="Member Ledger"/></a></td>
   </tr>
@@ -305,7 +305,7 @@ assets/
 ├── ledger_thumb.png        (250x200px)
 ├── full-res/
 │   ├── android_app.png
-│   ├── dashboard.png
+│   ├── dashboard.PNG
 │   └── ledger.png
 ```
 

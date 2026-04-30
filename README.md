@@ -37,7 +37,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Performance indicators | Track KPIs at a glance |
 
 *Screenshot: Dashboard with main metrics and navigation*
-![Dashboard Overview](assets/dashboard.PNG)
+![Dashboard Overview](assets/dashboard.png)
 
 ---
 
@@ -72,7 +72,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Arrears tracking | Identify delinquent accounts |
 
 *Screenshot: Member ledger with transaction history and balance*
-![Member Ledger View](assets/android_app.png)
+![Member Ledger View](assets/member_ledger.png)
 
 ---
 
@@ -89,7 +89,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Bulk billing | Process hundreds of readings |
 
 *Screenshot: Billing interface with tariff configuration*
-![Billing Screen](assets/android_app.png)
+![Billing Screen](assets/billing_control.png)
 
 ---
 
@@ -107,7 +107,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Reconciliation | Bank/system balance verification |
 
 *Screenshot: Reports dashboard with export options*
-![Reports View](assets/android_app.png)
+![Reports View](assets/report_center.png)
 
 ---
 
@@ -124,7 +124,7 @@ Water Project is a utility management solution designed to support end-to-end fi
 | Audit trails | Full transaction history |
 
 *Screenshot: Payment entry and cash session interface*
-![Payment Screen](assets/android_app.png)
+![Payment Screen](assets/cash_drawer.png)
 
 ---
 
